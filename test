@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>928 Civic Center Dr - Property Listing Summary</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #C00;
+            border-bottom: 2px solid #C00;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #444;
+            margin-top: 25px;
+        }
+        .status {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: orange;
+        }
+        .price {
+            font-size: 2em;
+            color: #008000;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            text-align: left;
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>928 Civic Center Dr, Rohnert Park, CA 94928</h1>
+        
+        <p class="status">Listing Status: CONTINGENT</p>
+        <p class="price">Price: $1,175,000</p>
+        
+        <h2>Property Overview</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Feature</th>
+                    <th>Detail</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Property Type</td>
+                    <td>Multi-Family (Quadruplex)</td>
+                </tr>
+                <tr>
+                    <td>Total Bedrooms</td>
+                    <td>8</td>
+                </tr>
+                <tr>
+                    <td>Total Bathrooms</td>
+                    <td>6.0</td>
+                </tr>
+                <tr>
+                    <td>Finished Square Footage</td>
+                    <td>3,584 sq ft</td>
+                </tr>
+                <tr>
+                    <td>Lot Size</td>
+                    <td>7,600 sq ft (0.1745 Acres)</td>
+                </tr>
+                <tr>
+                    <td>Year Built</td>
+                    <td>1976</td>
+                </tr>
+                <tr>
+                    <td>Parking</td>
+                    <td>4-Car Garage Spaces (Total 8 Parking Spaces)</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Investment & Unit Details</h2>
+        <ul>
+            <li>**Unit Structure:** Four townhome-style units.</li>
+            <li>**Unit Configuration:** Each unit is 2 bedrooms and 1.5 baths.</li>
+            <li>**Unit Size:** Each unit is approximately 896 sq ft.</li>
+            <li>**Unit Amenities:** Private fenced backyards and separate electric meters.</li>
+            <li>**Common Amenities:** On-site coin-operated laundry room.</li>
+        </ul>
+
+        <h2>Location Highlights</h2>
+        <p>Excellent investment property with easy freeway access, located near the SMART station, Sonoma State University, Graton Casino, and Spreckels Performing Arts Center.</p>
+        
+    </div>
+</body>
+</html>
